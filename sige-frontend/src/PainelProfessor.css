@@ -1,0 +1,245 @@
+/* ======= Layout Geral ======= */
+.painel {
+  background-color: #f7f9fc;
+  min-height: 100vh;
+  padding: 20px 40px;
+  font-family: "Poppins", sans-serif;
+  color: #000000;
+}
+
+/* ======= Cabeçalho ======= */
+.cabecalho {
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgb(112,194,197);
+  padding: 12px 24px;
+}
+
+.cabecalho h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.4rem;
+  color: #000000;
+}
+
+.cabecalho button {
+  background-color: #eaf6ea;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #06971B;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.cabecalho button:hover {
+  background-color: #d4f3d3;
+}
+
+/* ======= Filtros ======= */
+.filtros {
+  background-color: #ffffff;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 16px 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(34, 63, 138, 0.1);
+  border-left: 4px solid rgb(112,194,197);
+}
+
+.filtros label {
+  font-weight: 500;
+  color: #000000;
+}
+
+.filtros select {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccd4e6;
+  outline: none;
+  transition: 0.3s;
+  color: #000000;
+}
+
+.filtros select:hover,
+.filtros select:focus {
+  border-color: #000000;
+  box-shadow: 0 0 5px rgba(34, 63, 138, 0.25);
+}
+
+/* ======= Formulário ======= */
+.formulario {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  margin-top: 20px;
+  box-shadow: 0 3px 8px rgba(34, 63, 138, 0.1);
+  border-top: 3px solid #223F8A;
+}
+
+.formulario input,
+.formulario select {
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccd4e6;
+  margin-top: 4px;
+  transition: 0.3s;
+  color: #000000;
+}
+
+.formulario input:focus,
+.formulario select:focus {
+  border-color: #000000;
+  box-shadow: 0 0 4px rgba(34, 63, 138, 0.25);
+}
+
+.formulario button {
+  margin-top: 10px;
+  background-color: rgb(112,194,197);
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.formulario button:hover {
+  background-color: #000000;
+}
+
+/* ======= Tabelas ======= */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  font-size: 14px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(34, 63, 138, 0.08);
+}
+
+thead {
+  background-color: #e7ecfa;
+  color: #000000;
+}
+
+th, td {
+  border: 1px solid #e1e6f0;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  font-weight: 600;
+}
+
+tr:nth-child(even) {
+  background-color: #f9fbff;
+}
+
+tr:hover {
+  background-color: #eef3ff;
+}
+
+/* ======= Botões de ação ======= */
+button.bg-yellow-400,
+button.bg-red-500 {
+  border: none;
+  padding: 6px 9px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+button.bg-yellow-400 {
+  background-color: #ffc107;
+}
+
+button.bg-yellow-400:hover {
+  background-color: #e0a800;
+}
+
+button.bg-red-500 {
+  background-color: #dc3545;
+}
+
+button.bg-red-500:hover {
+  background-color: #c82333;
+}
+
+/* ======= Botões de Exportação ======= */
+.exportar-btns {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  margin-top: 15px;
+}
+
+.exportar-btns button {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+  color: white;
+}
+
+.exportar-btns button:nth-child(1) {
+  background-color: #000000;
+}
+
+.exportar-btns button:nth-child(1):hover {
+  background-color: #000000;
+}
+
+.exportar-btns button:nth-child(2) {
+  background-color: #06971B;
+}
+
+.exportar-btns button:nth-child(2):hover {
+  background-color: #047f16;
+}
+
+/* ======= Estatísticas ======= */
+table.text-sm th {
+  background-color: #eef1fb;
+  color: #000000;
+}
+
+table.text-sm td {
+  font-size: 13px;
+  color: #333;
+}
+
+/* ======= Responsividade ======= */
+@media (max-width: 768px) {
+  .filtros {
+    flex-direction: column;
+  }
+
+  .cabecalho h2 {
+    font-size: 1.2rem;
+  }
+
+  .formulario {
+    padding: 15px;
+  }
+
+  table th, table td {
+    padding: 6px;
+    font-size: 13px;
+  }
+}

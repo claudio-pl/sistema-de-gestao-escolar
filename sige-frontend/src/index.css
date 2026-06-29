@@ -1,0 +1,212 @@
+/* Paleta */
+:root {
+  --primary: #1ABD9C;
+  --primary-dark: rgb(112,194,197);
+  --text: #000000;
+  --background: #ffffff;
+  --muted: #f8f9fa;
+  --border: #e0e0e0;
+  --shadow: rgba(0, 0, 0, 0.08);
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", "Inter", Arial, sans-serif;
+}
+
+body {
+  background: var(--muted);
+  color: var(--text);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Links */
+a{
+  font-weight: 600;
+  font-size: 20px;
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+
+border: 1;
+  border-radius: 0;
+  padding: 12px 20px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+a:hover {
+  color: var(--primary-dark);
+  background-color: #fff;
+  border: 1;
+  border-radius: 0;
+  padding: 12px 20px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  box-shadow: 0 3px 6px var(--shadow);
+}
+
+/*MEUS BOTÕES*/
+
+
+/* Botões */
+button {
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: 0;
+  padding: 12px 20px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  box-shadow: 0 3px 6px var(--shadow);
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px var(--shadow);
+}
+
+button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+/* Cards */
+.card {
+  background: var(--background);
+  border-radius: 0;
+  padding: 20px;
+  margin: 20px 0;
+  box-shadow: 0 4px 10px var(--shadow);
+  transition: transform 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+/* Cabeçalho */
+header {
+  background: var(--primary);
+  color: #fff;
+  padding: 20px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 3px 8px var(--shadow);
+}
+
+header h1 {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  gap: 25px;
+}
+
+.navbar a {
+  color: #fff;
+  font-weight: 500;
+  padding: 8px 12px;
+  border-radius: 0;
+  transition: background 0.3s;
+}
+
+.navbar a:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* Tabelas */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  border-radius: 0;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 4px 12px var(--shadow);
+}
+
+table th,
+table td {
+  padding: 14px 16px;
+  text-align: left;
+}
+
+table thead {
+  background: var(--primary);
+  color: #fff;
+}
+
+table tbody tr:nth-child(even) {
+  background: #f4f4f4;
+}
+
+table tbody tr:hover {
+  background: #eafbe9;
+}
+
+/* Formulários */
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 0;
+  margin: 10px 0;
+  font-size: 15px;
+  background: #fff;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--primary);
+  outline: none;
+  box-shadow: 0 0 6px rgba(37, 84, 32, 0.3);
+}
+
+/* Rodapé */
+footer {
+  background: var(--text);
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  margin-top: 40px;
+  box-shadow: 0 -2px 8px var(--shadow);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .navbar {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  table th,
+  table td {
+    font-size: 14px;
+    padding: 10px;
+  }
+}
